@@ -1,1 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0E0E12"
+    android:padding="16dp">
 
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MR_PODDA FF PANEL"
+        android:textColor="#FF3D00"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Headshot Config + Bypass"
+        android:textColor="#8A8A96"
+        android:textSize="12sp"
+        android:layout_marginBottom="14dp" />
+
+    <Button
+        android:id="@+id/btnPerm"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/btn_bg"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:text="1.  GRANT STORAGE ACCESS" />
+
+    <Button
+        android:id="@+id/btnActivate"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/btn_primary"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:text="2.  ACTIVATE HEADSHOT PACK" />
+
+    <Button
+        android:id="@+id/btnBypass"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/btn_bg"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:text="3.  BYPASS  (LOCK FILES)" />
+
+    <Button
+        android:id="@+id/btnAuto"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/btn_bg"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:text="AUTO HEADSHOT  (ACCESSIBILITY)" />
+
+    <Button
+        android:id="@+id/btnRestore"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/btn_bg"
+        android:textColor="#B0B0BC"
+        android:textAllCaps="false"
+        android:text="RESTORE / UNLOCK" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#12121A"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/log"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#9CFF9C"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:text="ready..." />
+    </ScrollView>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="CREATED WITH MR_PODDA ACC STORE"
+        android:textColor="#FF3D00"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15" />
+</LinearLayout>
