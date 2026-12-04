@@ -1,1 +1,1 @@
-
+-keep class com.mrpodda.ffpanel.** { *; }
