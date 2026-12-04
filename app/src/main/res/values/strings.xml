@@ -1,1 +1,6 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MR PODDA FF PANEL</string>
+    <string name="acc_label">MR PODDA Auto Headshot</string>
+    <string name="acc_desc">Crosshair tap helper for Free Fire headshot.</string>
+</resources>
